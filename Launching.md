@@ -1,0 +1,124 @@
+# Launching
+
+Iridium can be run multiple different ways. Which method you choose depends on your use case.
+
+## Java Web Start \(JNLP\)
+
+| Important |  |
+| :--- | :--- |
+| ![](/Exclamation_mark-red.png) | Web Start \(JNLP\) is depreciated. and will not be included in future Java releases. Launch Iridium directly from the JAR file instead. |
+
+Web Start provides an easy way to launch Iridium without requiring any special software beyond a standard Java 8 installation.
+
+Iridium comes with example test scripts which are launched via Web Start. To run these examples, right click on the links below and save the jnlp files to the local disk. Then run the files with the `javaws` application.
+
+| Important |  |
+| --- | --- |
+| ![](Exclamation_mark-red.png) | You must have Chrome installed, as the examples are configured to use it. |
+
+| Note |  |
+| --- | --- |
+| ![](light-bulbs-Light-Bulb.jpg) | The Web Start download bar will appear to freeze, restart and then jump to 100%. This is expected. |
+
+The following demos run against dummy or public websites that anyone can use.
+
+1. [Security Testing](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/14.securitytest/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/14.securitytest)\)
+2. [Fragments](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/15.fragments/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/15.fragments)\)
+3. [Simple Steps](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/17.simplesteps/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/17.simplesteps)\)
+4. [PhantomJS](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/17.simplesteps/test-phantomjs.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/17.simplesteps)\)
+5. [Modify Requests](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/19.modifyrequests/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/19.modifyrequests)\)
+6. [Passive ZAP security scan](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/20.passivesecurity/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/20.passivesecurity)\)
+7. [Gherkin Examples](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/21.gherkinexamples/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/21.gherkinexamples)\)
+8. [Verifying classes and text](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/22.verification/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/22.verification)\)
+9. [Finding Dead Links](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/23.deadlinkcheck/test-gitbook.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/23.deadlinkcheck)\)
+10. [Acceptance Tests](https://raw.githubusercontent.com/mcasperson/IridiumApplicationTesting/master/examples/24.acceptancetests/test-populated.feature) \([code](https://github.com/mcasperson/IridiumApplicationTesting/tree/master/examples/24.acceptancetests)\)
+11. [Driver Per Scenario](https://raw.githubusercontent.com/mcasperson/IridiumApplicationTesting/master/examples/25.driverperscenario/test.jnlp) \([code](https://github.com/mcasperson/IridiumApplicationTesting/tree/master/examples/25.driverperscenario)\)
+
+The following demos run against Auto & General's quote and sale websites. If you run these more than once or twice you'll be blocked by a firewall, so they are more useful as code examples than as actual working demos.
+
+1. [Open Application](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/1.openapp/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/1.openapp)\)
+2. [Using Aliases](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/2.aliases/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/2.aliases)\)
+3. [Address Capture](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/3.addresscapture/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/3.addresscapture)\)
+4. [URL Mappings](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/4.urlmappings/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/4.urlmappings)\)
+5. [Data Set Collections](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/5.dataset/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/5.dataset)\)
+6. [Parallel Tests](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/6.paralleltest/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/6.paralleltest)\)
+7. [Tags](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/7.tags/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/7.tags)\)
+8. [Configuration Tags](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/8.configurationtags/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/8.configurationtags)\)
+9. Multiple Environments: [First](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/9.multipleenvironments/test-ecom.jnlp) and [Second](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/9.multipleenvironments/test-secure.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/9.multipleenvironments)\)
+10. [Multiple Brands](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/10.multiplebrands/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/10.multiplebrands)\)
+11. [Multiple Apps](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/11.multipleapps/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/11.multipleapps)\)
+12. [Loops](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/12.loops/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/12.loops)\)
+13. [Modifying Requests with BrowserMob](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/13.blockrequests/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/13.blockrequests)\)
+14. [Remote Tests on BrowserStack](https://raw.githubusercontent.com/AutoGeneral/IridiumApplicationTesting/master/examples/16.browserstack/test.jnlp) \([code](https://github.com/AutoGeneral/IridiumApplicationTesting/tree/master/examples/16.browserstack)\)
+
+## Gradle
+
+Tests can be run using the Gradle build script. To launch a test, run the following command:
+
+```
+ ./gradlew clean run -DappURLOverride=https://bodgeit.herokuapp.com -DtestSource=https://raw.githubusercontent.com/mcasperson/IridiumApplicationTesting/master/examples/14.securitytest/test.feature -DtestDestination=FIREFOX
+```
+
+See the [System Property Reference chapter](system_property_reference.md) for details on the system properties being passed to the Gradle run command.
+
+## JAR File
+
+You can download a compiled JAR file from [https://github.com/mcasperson/IridiumApplicationTesting/releases/latest](https://github.com/mcasperson/IridiumApplicationTesting/releases/latest).
+
+Tests can be run from a local copy of the Iridium UberJar. To launch a test, run the followig command:
+
+```
+ java -DappURLOverride=https://bodgeit.herokuapp.com -DtestSource=https://raw.githubusercontent.com/mcasperson/IridiumApplicationTesting/master/examples/14.securitytest/test.feature -DtestDestination=FIREFOX -jar IridiumApplicationTesting.jar
+```
+
+See the [System Property Reference chapter](system_property_reference.md) for details on the system properties being passed to the JAR file.
+
+## Java 9 JAR File
+
+In Java 9 you will need to pass the `--add-modules=java.se.ee` and `--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.desktop/java.awt.font=ALL-UNNAMED` arguments.
+
+```
+java --add-modules=java.se.ee --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.desktop/java.awt.font=ALL-UNNAMED -DappURLOverride=https://bodgeit.herokuapp.com -DtestSource=https://raw.githubusercontent.com/mcasperson/IridiumApplicationTesting/master/examples/14.securitytest/test.feature -DtestDestination=FIREFOX -jar IridiumApplicationTesting.jar
+```
+
+## Web Start Template
+
+The following XML can be used as a basic template for launching Iridium using Java Web Start. Typically you'll only need to change the value assigned to the `javaws.testSource` property to point to the location of your Cucumber test script.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<jnlp spec="1.0+" codebase="https://s3.amazonaws.com/iridium-release">
+    <information>
+      <title>Iridium</title>
+      <vendor>Auto and General</vendor>
+    </information>
+    <resources>
+      <j2se version="1.8"
+        href="http://java.sun.com/products/autodl/j2se"/>
+      <j2se version="1.9+"
+        href="http://java.sun.com/products/autodl/j2se"
+        java-vm-args="--add-modules=java.se.ee --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.desktop/java.awt.font=ALL-UNNAMED"/>
+      <property name="jnlp.packEnabled" value="false"/>
+      <property name="javaws.testSource" value="C:\tests\mytest.feature"/>
+      <property name="javaws.testDestination" value="Chrome"/>
+      <property name="javaws.openReportFile" value="true"/>
+      <property name="javaws.saveReportsInHomeDir" value="true"/>
+      <jar href="IridiumApplicationTesting.jar" main="true" />
+    </resources>
+    <application-desc
+        name="Web Application tester"
+        main-class="au.com.agic.apptesting.Main">
+    </application-desc>
+    <update check="timeout" policy="always"/>
+    <security>
+        <all-permissions/>
+    </security>
+</jnlp>
+```
+
+| Important |  |
+| --- | --- |
+| ![](Exclamation_mark-red.png) | ZAP currently has issues running under Java 9. See this [GitHub issue](https://github.com/zaproxy/zaproxy/issues/2602) for more information. |
+
+
+
