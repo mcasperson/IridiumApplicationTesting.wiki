@@ -36,7 +36,3 @@ The new file location is [https://s3.amazonaws.com/iridium-release](https://s3.a
 ```
 
 Files from [https://s3-ap-southeast-2.amazonaws.com/ag-iridium/](https://s3-ap-southeast-2.amazonaws.com/ag-iridium/)won't be updated, and the certificate used to sign the JAR file has expired, so you will most likely receive a warning if you do not update the location.
-
-# Table Of Contents
-
-Releases
