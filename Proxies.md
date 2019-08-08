@@ -12,7 +12,7 @@ Iridium creates an instance of the BrowserMob proxy by default, and can optional
 
 |Important|  |
 |-|-|
-|![](Exclamation_mark-red.png) |Not all browsers support proxy settings. The Marionette driver (used by the latest versions of Firefox) is one example of a WebDriver that currently ignores the proxy settings. This limitation comes from the WebDriver itself, and may be resoloved in future updates.|
+|![](https://user-images.githubusercontent.com/160104/62737651-9c6e7200-ba73-11e9-8098-24484a8fca57.png) |Not all browsers support proxy settings. The Marionette driver (used by the latest versions of Firefox) is one example of a WebDriver that currently ignores the proxy settings. This limitation comes from the WebDriver itself, and may be resoloved in future updates.|
 
 When ZAP is enabled, it is the last proxy in the chain before the external proxy.
 
