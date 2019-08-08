@@ -33,11 +33,11 @@ autocomplete-suggestion-list {
 }
 ```
 
-![](Screen Shot 2016-07-20 at 12.32.43 PM.png)
+![](https://user-images.githubusercontent.com/160104/62737313-d3905380-ba72-11e9-82a1-a03e592de7d6.png)
 7. Restart the Atom editor.
 8. Under a scenario in a .feature file, start typing a sentence like "And I populate". You will see a list of possible steps that can be added to the script. Replace populate with any of the words click, save, select, mouse, open, wait, set, dispatch, dump, delete or press to see the steps that are available for that action.
 
-![](Screen Shot 2016-07-20 at 12.25.12 PM.png)
+![](https://user-images.githubusercontent.com/160104/62737331-e014ac00-ba72-11e9-820b-7e27586a1073.png)
 
 If you continue typing after the prefix word of populate, click, save etc without using any spaces, Atom will narrow down the list of snippets matching all the characters. 
 
@@ -50,7 +50,7 @@ For example, if you type "populatedelay", all snippets that start with "populate
 
 The [fold-functions](https://atom.io/packages/fold-functions) is quite handy, as it allows you to collapse large test script down to the feature and scenario headings.
 
-![](Screen Shot 2016-11-02 at 8.48.32 am.png)
+![](https://user-images.githubusercontent.com/160104/62737356-ef93f500-ba72-11e9-88fd-f2b7847438c4.png)
 
 ## Atom Packages and Proxies
 Atom doesn't seem to work very well with proxies, but you can install packages manually.
@@ -63,7 +63,7 @@ This will checkout the snippets package directly into Atom, bypassing the need t
 # IntelliJ IDEA
 Import the sample project from [here](https://github.com/mcasperson/intellij-iridium-example) into IntelliJ. It includes the Cucumber and Iridium dependencies, and with the `Cucumber for Java` plugin installed, means that the Iridium step definitions will be integrated into IntelliJ IDEA's support for feature files.
 
-![](/assets/Screen Shot 2016-12-31 at 12.32.26 pm.png)
+![](https://user-images.githubusercontent.com/160104/62737405-0c302d00-ba73-11e9-9de1-6d8d62decc76.png)
 
 # Other Tools
 The [Tidy Gherkin](https://chrome.google.com/webstore/detail/tidy-gherkin/nobemmencanophcnicjhfhnjiimegjeo/related?hl=en-GB) Chrome extension provides a handy way to autoformat a Gherkin script.
