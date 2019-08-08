@@ -129,7 +129,7 @@ And disable it with the step:
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | It is recommended that you leave AutoAliasing enabled, that you use the “found by” steps without specifically referencing an alias, and that any selector that is not self evident be referenced by a human readable alias name. |
+| ![](https://user-images.githubusercontent.com/160104/62736929-f53d0b00-ba71-11e9-89e0-6dcb433f486d.png) | It is recommended that you leave AutoAliasing enabled, that you use the “found by” steps without specifically referencing an alias, and that any selector that is not self evident be referenced by a human readable alias name. |
 
 ## A question of code duplication
 
