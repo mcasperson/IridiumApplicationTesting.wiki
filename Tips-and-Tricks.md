@@ -64,7 +64,7 @@ You may see the following error when attempting to run tests in IE 11:
 
 This can be resolved by adding the site you are testing to the list of trusted sites.
 
-![](IE.PNG)
+![](https://user-images.githubusercontent.com/160104/62737777-038c2680-ba74-11e9-9e7f-ccfc06653bd1.PNG)
 
 If you see errors like `Unable to get browser` follow the advice [in this issue](https://github.com/SeleniumHQ/selenium-google-code-issue-archive/issues/6511):
 
@@ -94,7 +94,7 @@ The IE WebDriver will set the browser proxy settings, and a crash or termminatio
 
 To fix this open up Internet Options, click the Connections tab, click LAN settings, and remove any proxy information.
 
-![](/assets/Capture2.PNG)
+![](https://user-images.githubusercontent.com/160104/62737796-1141ac00-ba74-11e9-9768-e221a8977eb9.PNG)
 
 ## Clearing the Java Cache
 
