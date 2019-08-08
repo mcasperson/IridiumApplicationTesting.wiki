@@ -2,7 +2,7 @@
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | Java Web Start places restrictions on the system properties that can be defined in a JNLP file. Any system property prefixed with `javaws.` is allowed. All the system properties listed below can also be set with the `javaws.` prefix, and indeed this prefix is required when launching Iridium from Java Web Start. The `javaws.` prefix can be \(and usually is\) omitted if running Iridium from a JAR directly, and must be omitted if running Iridium via Gradle. |
+| ![](https://user-images.githubusercontent.com/160104/62737651-9c6e7200-ba73-11e9-8098-24484a8fca57.png) | Java Web Start places restrictions on the system properties that can be defined in a JNLP file. Any system property prefixed with `javaws.` is allowed. All the system properties listed below can also be set with the `javaws.` prefix, and indeed this prefix is required when launching Iridium from Java Web Start. The `javaws.` prefix can be \(and usually is\) omitted if running Iridium from a JAR directly, and must be omitted if running Iridium via Gradle. |
 
 System properties marked as \* are required.
 
