@@ -6,7 +6,7 @@ Iridium can be run multiple different ways. Which method you choose depends on y
 
 | Important |  |
 | :--- | :--- |
-| ![](/Exclamation_mark-red.png) | Web Start \(JNLP\) is depreciated. and will not be included in future Java releases. Launch Iridium directly from the JAR file instead. |
+| ![](https://user-images.githubusercontent.com/160104/62737530-587b6d00-ba73-11e9-9348-1d59a58719a5.png) | Web Start \(JNLP\) is depreciated. and will not be included in future Java releases. Launch Iridium directly from the JAR file instead. |
 
 Web Start provides an easy way to launch Iridium without requiring any special software beyond a standard Java 8 installation.
 
@@ -14,11 +14,11 @@ Iridium comes with example test scripts which are launched via Web Start. To run
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | You must have Chrome installed, as the examples are configured to use it. |
+| ![](https://user-images.githubusercontent.com/160104/62737530-587b6d00-ba73-11e9-9348-1d59a58719a5.png) | You must have Chrome installed, as the examples are configured to use it. |
 
 | Note |  |
 | --- | --- |
-| ![](light-bulbs-Light-Bulb.jpg) | The Web Start download bar will appear to freeze, restart and then jump to 100%. This is expected. |
+| ![](https://user-images.githubusercontent.com/160104/62737597-78ab2c00-ba73-11e9-9b9e-38f2d553626d.jpg) | The Web Start download bar will appear to freeze, restart and then jump to 100%. This is expected. |
 
 The following demos run against dummy or public websites that anyone can use.
 
@@ -118,7 +118,7 @@ The following XML can be used as a basic template for launching Iridium using Ja
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | ZAP currently has issues running under Java 9. See this [GitHub issue](https://github.com/zaproxy/zaproxy/issues/2602) for more information. |
+| ![](https://user-images.githubusercontent.com/160104/62737530-587b6d00-ba73-11e9-9348-1d59a58719a5.png) | ZAP currently has issues running under Java 9. See this [GitHub issue](https://github.com/zaproxy/zaproxy/issues/2602) for more information. |
 
 
 
