@@ -100,17 +100,17 @@ To fix this open up Internet Options, click the Connections tab, click LAN setti
 
 To force Java Web Start to download the latest version of Iridium, you need to clear the Java cache. Open the Java control panel, click **Settings** -&gt; **Delete Files** -&gt; **All**.
 
-![](Screen Shot 2016-08-26 at 2.08.13 PM.png)
+![](https://user-images.githubusercontent.com/160104/62737859-3df5c380-ba74-11e9-9a21-d4b4d8e8122d.png)
 
 ## Finding XPaths and CSS Selectors
 
 The Chrome developer tools give you an easy way to find the XPath and CSS selectors for an element. Right click on the element, select **Copy**, and then select **Copy XPath**.
 
-![](Screen Shot 2016-11-04 at 6.31.38 am.png)
+![](https://user-images.githubusercontent.com/160104/62737881-4b12b280-ba74-11e9-9f2c-454bd7249172.png)
 
 Besides the Chrome developer tools, there are some Firefox add-ons extensions also which could help you to locate web elements. For example, [WebDriver Element Locator](https://addons.mozilla.org/en-GB/firefox/addon/element-locator-for-webdriv/?src=api) is one of them. To use this extension, simply right click on the web element you wish to locate, select an appropriate locator string and it'll be copied to your clipboard.
 
-![](/assets/WebElementLocator1.png)
+![](https://user-images.githubusercontent.com/160104/62737909-59f96500-ba74-11e9-88f0-467450c4ddf7.png)
 
 ## HTTPS sites not loading with BrowserMob
 
@@ -120,7 +120,7 @@ With BrowserMob enabled, you may find that HTTPS sites don't load when Iridium i
 
 The following JavaScript will enable the browser to zoom in \(or out\) of the page.
 
-![](/assets/js.PNG)
+![](https://user-images.githubusercontent.com/160104/62737943-667dbd80-ba74-11e9-8a9c-cc1e0582dd57.PNG)
 
 Where '90%' is equal to the desired zoom level.
 
