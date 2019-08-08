@@ -194,7 +194,7 @@ But use the `#IMPORT` feature sparingly. It is difficult to jump between files a
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | It is recommended that tags be used to share common scenarios and create execution paths in a feature. It is recommended that the `#IMPORT` feature only be used to reference duplicated content between features. |
+| ![](https://user-images.githubusercontent.com/160104/62736929-f53d0b00-ba71-11e9-89e0-6dcb433f486d.png) | It is recommended that tags be used to share common scenarios and create execution paths in a feature. It is recommended that the `#IMPORT` feature only be used to reference duplicated content between features. |
 
 ## A question of inputs
 
@@ -288,7 +288,7 @@ The big difference between data sets and scenario outlines is their scope. Scena
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | When testing an isolated feature that can be contained in a scenario, it is recommended that a scenario outline be used. When writing end to end tests that reference different related variables across scenarios, it is recommended that datasets be used. |
+| ![](https://user-images.githubusercontent.com/160104/62736929-f53d0b00-ba71-11e9-89e0-6dcb433f486d.png) | When testing an isolated feature that can be contained in a scenario, it is recommended that a scenario outline be used. When writing end to end tests that reference different related variables across scenarios, it is recommended that datasets be used. |
 
 ## How to structure tests
 
