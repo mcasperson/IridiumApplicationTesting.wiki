@@ -11,7 +11,7 @@ A scenario holds a one or more steps that are logically grouped to represent som
 
 | Note |  |
 | --- | --- |
-| ![](light-bulbs-Light-Bulb.jpg) | Note that Iridium uses a slightly different interpretation of Features and Scenarios than traditional Cucumber features. Read [Are Cucumber Features and Scenarios to Be Taken Literally?](https://dzone.com/articles/do-you-need-to-take-a-literal-view-of-features-and) for a more detailed explanation. |
+| ![](https://user-images.githubusercontent.com/160104/62738002-8c0ac700-ba74-11e9-97c5-36944e652680.jpg) | Note that Iridium uses a slightly different interpretation of Features and Scenarios than traditional Cucumber features. Read [Are Cucumber Features and Scenarios to Be Taken Literally?](https://dzone.com/articles/do-you-need-to-take-a-literal-view-of-features-and) for a more detailed explanation. |
 
 Steps are actions that represent single interactions with a web page. They could be opening a URL, clicking a button or filling in a text box.
 
@@ -121,7 +121,7 @@ Tests can be split up so common Scenarios can be shared between multiple feature
 
 | Note |  |
 | --- | --- |
-| ![](light-bulbs-Light-Bulb.jpg) | Fragments should be used with caution as they can lead to tests that are difficult to read. See the [Best Practises](best_practices.md) chapter for more details. |
+| ![](https://user-images.githubusercontent.com/160104/62738002-8c0ac700-ba74-11e9-97c5-36944e652680.jpg) | Fragments should be used with caution as they can lead to tests that are difficult to read. See the [Best Practises](best_practices.md) chapter for more details. |
 
 Any feature file can include a comment like this:
 
@@ -160,7 +160,7 @@ This means that `~@OPM,@SOMETAG;~@CTM` will run all scenarios that \(don't have 
 
 | Note |  |
 | --- | --- |
-| ![](light-bulbs-Light-Bulb.jpg) | A handy tip for remembering how a string with commas and semicolons is broken down into boolean logic is to remember that AND is a longer word that OR, a semicolon is a bigger charater than a colon, and that the bigger semicolon charater means the bigger AND word, while a smaller comma charater means the smaller OR word. |
+| ![](https://user-images.githubusercontent.com/160104/62738002-8c0ac700-ba74-11e9-97c5-36944e652680.jpg) | A handy tip for remembering how a string with commas and semicolons is broken down into boolean logic is to remember that AND is a longer word that OR, a semicolon is a bigger charater than a colon, and that the bigger semicolon charater means the bigger AND word, while a smaller comma charater means the smaller OR word. |
 
 ## Tags in configuration
 
@@ -296,7 +296,7 @@ CarRegoValue,CarDetailsMakeIndex,CarDetailsFuelIndex,CarDetailsModelIndex,CarDet
 
 | Note |  |
 | --- | --- |
-| ![](light-bulbs-Light-Bulb.jpg) | Gherkin Scenario Outlines may be a better solution than Data set collections. See the [Best Practices](best_practices.md) chapter for more details. |
+| ![](https://user-images.githubusercontent.com/160104/62738002-8c0ac700-ba74-11e9-97c5-36944e652680.jpg) | Gherkin Scenario Outlines may be a better solution than Data set collections. See the [Best Practices](best_practices.md) chapter for more details. |
 
 ## Running Multiple Tests
 
