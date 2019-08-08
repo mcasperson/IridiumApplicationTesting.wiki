@@ -52,7 +52,7 @@ And this one, which waits for the element to be present in the DOM but not neces
 
 | Important |  |
 | --- | --- |
-| ![](light-bulbs-Light-Bulb.jpg) | Be aware that services like BrowserStack place a limit on how long the browser can be idle for before terminating the session. For this reason waiting longer than 90 seconds is not recommended. |
+| ![](https://user-images.githubusercontent.com/160104/62737019-333a2f00-ba72-11e9-918f-fdfd86ef870d.jpg) | Be aware that services like BrowserStack place a limit on how long the browser can be idle for before terminating the session. For this reason waiting longer than 90 seconds is not recommended. |
 
 ### Implicitly waiting for elements
 
