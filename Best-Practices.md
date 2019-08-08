@@ -8,11 +8,11 @@ Gherkin allows you to add comments after the hash symbol \(\#\), or as [free tex
 
 The code [folding feature](https://atom.io/packages/fold-functions) in Atom will display free text comments when a Scenario is folded. This gives the reader a way to fold long scripts while being able read these free text comments.
 
-![](Screen Shot 2016-11-02 at 8.53.20 am.png)
+![](https://user-images.githubusercontent.com/160104/62736960-0ab23500-ba72-11e9-8fad-1fd6424e5e93.png)
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | It is recommended that free text comments be used under Feature or Scenario headings instead of adding comments with a hash symbol. |
+| ![](https://user-images.githubusercontent.com/160104/62736929-f53d0b00-ba71-11e9-89e0-6dcb433f486d.png) | It is recommended that free text comments be used under Feature or Scenario headings instead of adding comments with a hash symbol. |
 
 ## A question of timing
 
@@ -30,7 +30,7 @@ This step defines the amount of time that Iridium will wait between steps that i
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | It is recommended that the delay be set to at least 1 second to simulate the delay of a human user as they move the mouse or tab over the forms. |
+| ![](https://user-images.githubusercontent.com/160104/62736929-f53d0b00-ba71-11e9-89e0-6dcb433f486d.png) | It is recommended that the delay be set to at least 1 second to simulate the delay of a human user as they move the mouse or tab over the forms. |
 
 ### Explicitly waiting for elements
 
@@ -48,7 +48,7 @@ And this one, which waits for the element to be present in the DOM but not neces
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | It is recommended that explicit wait steps be used to indicate points in the test that are expected to take some time to complete. |
+| ![](https://user-images.githubusercontent.com/160104/62736929-f53d0b00-ba71-11e9-89e0-6dcb433f486d.png) | It is recommended that explicit wait steps be used to indicate points in the test that are expected to take some time to complete. |
 
 | Important |  |
 | --- | --- |
@@ -70,7 +70,7 @@ Setting the default wait time to 30 seconds means that steps will wait up to 30 
 
 | Important |  |
 | --- | --- |
-| ![](Exclamation_mark-red.png) | If tests should fail because of a slow web application, it is recommended that you set the default wait time to a small value. Otherwise set the default wait time to a high value to allow to test to complete when there are performance issues. |
+| ![](https://user-images.githubusercontent.com/160104/62736929-f53d0b00-ba71-11e9-89e0-6dcb433f486d.png) | If tests should fail because of a slow web application, it is recommended that you set the default wait time to a small value. Otherwise set the default wait time to a high value to allow to test to complete when there are performance issues. |
 
 ## A question of abstraction
 
