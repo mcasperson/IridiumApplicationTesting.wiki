@@ -10,10 +10,10 @@ You will want to enable the Web Start console. This gives you feedback on how th
 
 Open the **Java Control Panel**, click the **Advanced** tab, and select the **Show Console** option.
 
-![](Screen Shot 2016-07-07 at 5.08.09 PM.png)
+![](https://user-images.githubusercontent.com/160104/62737466-3124a000-ba73-11e9-814a-797738b89cbb.png)
 
 ## Windows Firewall
 
 The first time you run the application in Windows, you may be prompted to allow it to access the network. Click the **Allow access** button if you see this prompt.
 
-![](Capture.PNG)
+![](https://user-images.githubusercontent.com/160104/62737488-3d106200-ba73-11e9-82a7-76d7b5253772.PNG)
