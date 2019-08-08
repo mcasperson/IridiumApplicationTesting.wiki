@@ -12,10 +12,10 @@ Follow these instructions to install the Iridium Snippets package in Atom:
 2. Open the Atom editor.
 3. Open the **Preferences** menu. The exact location of this menu differs on each OS, but it can be found in the toolbar.
 
-![](Screen Shot 2016-07-20 at 12.20.19 PM.png) 
+![](https://user-images.githubusercontent.com/160104/62737211-97f58980-ba72-11e9-911c-f916da418e4d.png) 
 4. Click the **Install** link, search for the package **iridium-snippets**, and click the **Install** button.
 
-![](Screen Shot 2016-07-20 at 12.22.05 PM.png)
+![](https://user-images.githubusercontent.com/160104/62737269-ba87a280-ba72-11e9-916b-c7c5399008c4.png)
 5. Click the **Open Config Folder** button.
 6. Add the following text to the end of the **styles.less** file, and save the changes.
 ```
