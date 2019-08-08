@@ -59,7 +59,7 @@ The input should be a JSON object with the system property names as keys.
 
 A simple test that opens google.com took around 50000 ms and consumed around 250 MB. Your results will vary, but these values are a good starting place for any customisation.
 
-![](/assets/Screenshot-2017-10-19 Lambda Management Console%284%29.png)
+![](https://user-images.githubusercontent.com/160104/62736881-cde63e00-ba71-11e9-9929-421babaad0a5.png)
 
 #### 
 
