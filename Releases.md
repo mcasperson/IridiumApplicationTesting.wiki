@@ -1,10 +1,10 @@
 # Releases
 # 1.0.82 TBD
 
-Updated to Chrome driver 78.0.3904.70
-Updated to Firefox driver 0.25.0
-Updated Opera driver to 76.0.3809.132
-Updated to Selenium 4.0.0-alpha3
+* Updated to Chrome driver 78.0.3904.70
+* Updated to Firefox driver 0.25.0
+* Updated Opera driver to 76.0.3809.132
+* Updated to Selenium 4.0.0-alpha3
 
 Note that later versions of Chrome have a bug that affects selecting SVG elements. See [here](https://github.com/SeleniumHQ/selenium/issues/7545) for details.
 
