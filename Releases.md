@@ -1,12 +1,13 @@
 # Releases
-# 1.0.82 TBD
+# [1.0.83](https://github.com/mcasperson/IridiumApplicationTesting/releases/tag/1.0.83) 27th October 2019
 
 * Updated to Chrome driver 78.0.3904.70
 * Updated to Firefox driver 0.25.0
 * Updated Opera driver to 76.0.3809.132
 * Updated to Selenium 4.0.0-alpha3
+* Fixed a bug where the Chrome driver loaded after the Opera driver
 
-Note that later versions of Chrome have a bug that affects selecting SVG elements. See [here](https://github.com/SeleniumHQ/selenium/issues/7545) for details.
+Note that later versions of Chrome and Opera have a bug that affects selecting SVG elements. See [here](https://github.com/SeleniumHQ/selenium/issues/7545) for details.
 
 # [1.0.81](https://github.com/mcasperson/IridiumApplicationTesting/releases/tag/1.0.81) 29th March 2019
 
