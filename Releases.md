@@ -13,7 +13,7 @@
 * Updated to Selenium 4.0.0-alpha3
 * Fixed a bug where the Chrome driver loaded after the Opera driver
 
-Note that later versions of Chrome and Opera have a bug that affects selecting SVG elements. See [here](https://github.com/SeleniumHQ/selenium/issues/7545) for details.
+Note that later versions of Chrome and Opera have a bug that affects selecting SVG elements. See [here](https://bugs.chromium.org/p/chromedriver/issues/detail?id=3131&can=1&q=Stale%20element%20not%20found&colspec=ID%20Status%20Pri%20Owner%20Summary) for details.
 
 # [1.0.81](https://github.com/mcasperson/IridiumApplicationTesting/releases/tag/1.0.81) 29th March 2019
 
