@@ -1,4 +1,10 @@
 # Releases
+
+# [1.0.84](https://github.com/mcasperson/IridiumApplicationTesting/releases/tag/1.0.84) 28th October 2019
+
+* Updated a bunch of dependencies
+* Updated Gradle
+
 # [1.0.83](https://github.com/mcasperson/IridiumApplicationTesting/releases/tag/1.0.83) 27th October 2019
 
 * Updated to Chrome driver 78.0.3904.70
